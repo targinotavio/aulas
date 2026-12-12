@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #222222;
+    width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #999999;
+}
+
+h1 {
+    color: #1f3a6e;
+}
+
+#frase {
+    font-style: italic;
+}
+
+.foto {
+    width: 150px;
+    border: 2px solid #1f3a6e;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td th {
+    border: 1px solid #999999;
+    padding: 6ch;
+}
